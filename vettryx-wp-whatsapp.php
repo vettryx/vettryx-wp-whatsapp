@@ -4,6 +4,9 @@
  * Plugin URI:  https://github.com/vettryx/vettryx-wp-core
  * Description: Botão flutuante nativo e ultraleve do WhatsApp, focado em conversão e performance.
  * Version:     1.1.1
+ * Requires at least: 6.4
+ * Requires PHP: 8.2
+ * Text Domain: vettryx-wp-whatsapp
  * Author:      VETTRYX Tech
  * Author URI:  https://vettryx.com.br
  * License:     Proprietária (Uso Comercial Exclusivo)
